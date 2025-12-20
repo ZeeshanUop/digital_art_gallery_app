@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "349159214950",
+    "project_id": "digitalartgallery-1122",
+    "storage_bucket": "digitalartgallery-1122.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:349159214950:android:02b469e9f1a4a422e2c2a7",
+        "android_client_info": {
+          "package_name": "com.example.digital_art_gallery"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBcgCVkVZ0eBi2K_elUgc12pWH2CfER2o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
